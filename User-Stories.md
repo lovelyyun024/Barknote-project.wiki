@@ -32,6 +32,9 @@ Log Out
 
 Create Notebooks
 * As a user, I want to create new notebooks with distinct titles for efficient organization.
+``When I'm on the `/notebooks/create` page:``
+````I can create and submit new Notebooks.
+
 
 View Notebooks
 * As a user, I want to easily view a list of all my notebooks for quick navigation.
@@ -41,3 +44,15 @@ Update Notebooks
 
 Delete Notebooks
 * As a user, I want to delete unnecessary notebooks to maintain a clutter-free workspace.
+
+Create Notes
+* As a user, I want to create new notes within specific notebooks for organized content.
+
+View Notes
+* As a user, I want to view a list of all notes within a selected notebook for quick reference.
+
+Update Notes
+* As a user, I want to edit the content or details of my existing notes for accuracy.
+
+Delete Notes
+* As a user, I want to delete outdated or unnecessary notes to keep my workspace tidy.
