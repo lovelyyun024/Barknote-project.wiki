@@ -30,19 +30,22 @@ Log Out
 * I can log out of my account and be redirected to a page displaying recent FauxTweets.
 * So that I can easily log out to keep my information secure.
 
+View Notebooks
+* As a user, I want to easily view a list of all my notebooks for quick navigation.
+* When I'm on the `/notebooks:` page, a list of all user notebooks will be displayed.
+* When I'm on the `/notebooks/:id` page, the contents of a specific notebook will be displayed.
+
 Create Notebooks
 * As a user, I want to create new notebooks with distinct titles for efficient organization.
 * When I'm on the `/notebooks/create` page, I can create and submit new Notebooks.
 
-
-View Notebooks
-* As a user, I want to easily view a list of all my notebooks for quick navigation.
-
 Update Notebooks
 * As a user, I want to modify the titles or contents of my existing notebooks for flexibility.
+* When I'm on the `/notebooks/:id` page, I can update my existing Notebooks.
 
 Delete Notebooks
 * As a user, I want to delete unnecessary notebooks to maintain a clutter-free workspace.
+* When I'm on the `/notebooks/:id` page, I can delete my existing Notebooks.
 
 Create Notes
 * As a user, I want to create new notes within specific notebooks for organized content.
