@@ -34,7 +34,7 @@ Log Out
 # 1. Notebooks
 View Notebooks
 * As a user, I want to easily view a list of all my notebooks for quick navigation.
-* When I'm on the `/notebooks:` page, a list of all user notebooks will be displayed.
+* When I'm on the `/notebooks` page, a list of all user notebooks will be displayed.
 * When I'm on the `/notebooks/:id` page, the contents of a specific notebook will be displayed.
 
 Create Notebooks
@@ -50,14 +50,21 @@ Delete Notebooks
 * When I'm on the `/notebooks/:id` page, I can delete my existing Notebooks.
 
 # 2. Notes
-Create Notes
-* As a user, I want to create new notes within specific notebooks for organized content.
 
 View Notes
 * As a user, I want to view a list of all notes within a selected notebook for quick reference.
+* When I'm on the `/notes` page, a list of all user notes will be displayed.
+* When I'm on the `/notes/:id` page, the contents of a specific note will be displayed.
+
+Create Notes
+As a user, I want to create new notes within specific notebooks for organized content.
+* When I'm on the `/notes/create` page, I can create and submit new Notes.
 
 Update Notes
 * As a user, I want to edit the content or details of my existing notes for accuracy.
+* When I'm on the `/notes/:id` page, I can update my Notes.
 
 Delete Notes
 * As a user, I want to delete outdated or unnecessary notes to keep my workspace tidy.
+* When I'm on the `/notes/:id` page, I can delete my existing Notebooks.
+
