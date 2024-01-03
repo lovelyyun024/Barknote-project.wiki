@@ -34,10 +34,10 @@ GET /api/notebooks/
 POST /api/notebooks
 * Create a new notebook
 
-Put /api/notebooks
+Put /api/notebooks/:notebookId
 * Update a notebook
 
-DELETE /api/notebooks
+DELETE /api/notebooks/:notebookId
 * Delete a notebook
 
 **Notes**
@@ -51,8 +51,8 @@ GET /api/notebooks/:notebookId
 POST /api/notebooks/:notebookId
 * Create a new notebook
 
-Put /api/notebooks/:notebookId
+Put /api/notes/:notesId
 * Delete a notebook
 
-DELETE /api/notebooks/:notebookId
+DELETE /api/notes/:notesId
 * Delete a notebook
