@@ -34,8 +34,10 @@ Create Notebooks
 * As a user, I want to create new notebooks with distinct titles for efficient organization.
 
 View Notebooks
-As a user, I want to easily view a list of all my notebooks for quick navigation.
+* As a user, I want to easily view a list of all my notebooks for quick navigation.
+
 Update Notebooks
-As a user, I want to modify the titles or contents of my existing notebooks for flexibility.
+* As a user, I want to modify the titles or contents of my existing notebooks for flexibility.
+
 Delete Notebooks
-As a user, I want to delete unnecessary notebooks to maintain a clutter-free workspace.
+* As a user, I want to delete unnecessary notebooks to maintain a clutter-free workspace.
