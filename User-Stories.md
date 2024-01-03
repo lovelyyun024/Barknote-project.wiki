@@ -58,13 +58,12 @@ View Notes
 
 Create Notes
 As a user, I want to create new notes within specific notebooks for organized content.
-* When I'm on the `/notes/create` page, I can create and submit new Notes.
+* When I'm on the `/notes/create` page, I can create and submit new Note.
 
 Update Notes
 * As a user, I want to edit the content or details of my existing notes for accuracy.
-* When I'm on the `/notes/:id` page, I can update my Notes.
+* When I'm on the `/notes/:id` page, I can update my Note.
 
 Delete Notes
 * As a user, I want to delete outdated or unnecessary notes to keep my workspace tidy.
-* When I'm on the `/notes/:id` page, I can delete my existing Notebooks.
-
+* When I'm on the `/notes/:id` page, I can delete my Note.
