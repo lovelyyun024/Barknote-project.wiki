@@ -32,7 +32,7 @@ Log Out
 
 Create Notebooks
 * As a user, I want to create new notebooks with distinct titles for efficient organization.
-* * When I'm on the `/notebooks/create` page: 
+* *  When I'm on the `/notebooks/create` page: 
 I can create and submit new Notebooks.
 
 
