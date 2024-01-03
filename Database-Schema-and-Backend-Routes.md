@@ -24,3 +24,34 @@ POST /api/auth/login
 
 DELETE /api/auth/
 * Logs out a user
+
+**Notebooks**
+
+GET /api/notebooks/
+* Returns a list of logged-in user's notebooks
+
+POST /api/notebooks
+* Create a new notebook
+
+Put /api/notebooks
+* Update a notebook
+
+DELETE /api/notebooks
+* Delete a notebook
+
+**Notes**
+
+GET /api/notes/
+* Returns a list of logged-in user's notebooks
+
+GET /api/notebooks/:notebookId
+* Returns a list of notes from a specified notebook
+
+POST /api/notebooks/:notebookId
+* Create a new notebook
+
+Put /api/notebooks/:notebookId
+* Delete a notebook
+
+DELETE /api/notebooks/:notebookId
+* Delete a notebook
