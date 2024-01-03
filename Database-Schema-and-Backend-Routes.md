@@ -57,4 +57,4 @@ Put /api/notes/:notesId
 DELETE /api/notes/:notesId
 * Delete a notebook
 
-## !! Bonus features' routes to be updated
+### !! Bonus features' routes to be updated
