@@ -30,8 +30,6 @@ Log Out
 * I can log out of my account and be redirected to a page displaying recent FauxTweets.
 * So that I can easily log out to keep my information secure.
 
-1. Notebooks
-
 Create Notebooks
 * As a user, I want to create new notebooks with distinct titles for efficient organization.
 View Notebooks
@@ -40,10 +38,3 @@ Update Notebooks
 * As a user, I want to modify the titles or contents of my existing notebooks for flexibility.
 Delete Notebooks
 * As a user, I want to delete unnecessary notebooks to maintain a clutter-free workspace.
-
-
-2. Notes
-Create Notes
-View Notes
-Update Notes
-Delete Notes
