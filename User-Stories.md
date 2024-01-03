@@ -1,3 +1,4 @@
+# Users
 Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 * When I'm on the `/signup` page:
@@ -30,6 +31,10 @@ Log Out
 * I can log out of my account and be redirected to a page displaying recent FauxTweets.
 * So that I can easily log out to keep my information secure.
 
+# 1. Notebooks
+
+***
+
 View Notebooks
 * As a user, I want to easily view a list of all my notebooks for quick navigation.
 * When I'm on the `/notebooks:` page, a list of all user notebooks will be displayed.
@@ -46,6 +51,11 @@ Update Notebooks
 Delete Notebooks
 * As a user, I want to delete unnecessary notebooks to maintain a clutter-free workspace.
 * When I'm on the `/notebooks/:id` page, I can delete my existing Notebooks.
+
+# 2. Notes
+
+***
+
 
 Create Notes
 * As a user, I want to create new notes within specific notebooks for organized content.
