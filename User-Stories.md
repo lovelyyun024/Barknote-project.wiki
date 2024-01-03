@@ -32,9 +32,6 @@ Log Out
 * So that I can easily log out to keep my information secure.
 
 # 1. Notebooks
-
-***
-
 View Notebooks
 * As a user, I want to easily view a list of all my notebooks for quick navigation.
 * When I'm on the `/notebooks:` page, a list of all user notebooks will be displayed.
@@ -53,10 +50,6 @@ Delete Notebooks
 * When I'm on the `/notebooks/:id` page, I can delete my existing Notebooks.
 
 # 2. Notes
-
-***
-
-
 Create Notes
 * As a user, I want to create new notes within specific notebooks for organized content.
 
