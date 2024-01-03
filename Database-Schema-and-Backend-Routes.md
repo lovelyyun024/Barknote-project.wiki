@@ -5,6 +5,7 @@
 # Backend Routes
 
 **Users**
+
 GET /api/users/
 * Returns the information for all users
 
