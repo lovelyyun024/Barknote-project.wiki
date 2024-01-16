@@ -28,8 +28,11 @@ DELETE /api/auth/
 
 **Notebooks**
 
-GET /api/notebooks/
+GET /api/notebooks
 * Returns a list of logged-in user's notebooks
+
+GET /api/notebooks/:notebookId
+* Returns a specific notebook with its associated notes data
 
 POST /api/notebooks
 * Create a new notebook
@@ -42,19 +45,19 @@ DELETE /api/notebooks/:notebookId
 
 **Notes**
 
-GET /api/notes/
-* Returns a list of logged-in user's notebooks
+GET /api/notes
+* Returns a list of logged-in user's notes
 
-GET /api/notebooks/:notebookId
-* Returns a list of notes from a specified notebook
+GET /api/notes/:noteId
+* Returns a specific note
 
-POST /api/notebooks/:notebookId
-* Create a new notebook
+POST /api/notes
+* Create a new note
 
-Put /api/notes/:notesId
-* Delete a notebook
+Put /api/notes/:noteId
+* Update a note
 
-DELETE /api/notes/:notesId
-* Delete a notebook
+DELETE /api/notes/:noteId
+* Delete a note
 
 ### !! Bonus features' routes to be updated
